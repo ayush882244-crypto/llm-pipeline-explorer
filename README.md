@@ -11,4 +11,4 @@ Interactive single-file web visualizer exploring how large language models turn 
 Open `index.html` directly in any modern browser — no build step or server required.
 
 ## Live Demo
-https://ayush882244-crypto.github.io/portfolio-v2/demos/llm-pipeline/
+https://ayush882244-crypto.github.io/Ayush-portfolio/demos/llm-pipeline/
